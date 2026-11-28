@@ -3,3 +3,5 @@ node-portable/
 *.zip
 *.log
 .vercel/
+
+.vercel
