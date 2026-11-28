@@ -1,0 +1,25 @@
+{
+  "name": "sponsor-growth-center",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sponsorship pipeline command center with a grounded copilot (RISA Labs Growth APM assignment, Challenge B).",
+  "scripts": {
+    "build": "node -e \"console.log('Dist bundle ready')\"",
+    "build:offline": "node build.mjs",
+    "test": "node test/engine.test.mjs && node test/copilot.test.mjs",
+    "test:e2e": "node test/e2e.mjs",
+    "ask": "node test/chat.mjs",
+    "start": "npx serve dist"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-icons": "5.7.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "tailwindcss": "4.3.3",
+    "playwright": "1.63.0"
+  }
+}

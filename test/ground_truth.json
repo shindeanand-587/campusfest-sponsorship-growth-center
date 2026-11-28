@@ -1,0 +1,146 @@
+{
+ "2025-01-26": {
+  "stages": {
+   "prospecting": 2,
+   "contacted": 1
+  },
+  "confirmed_value": 0,
+  "qual": {
+   "unreviewed": 31,
+   "qualified": 3,
+   "engaged": 2,
+   "unqualified": 1
+  },
+  "interactions": 74,
+  "sends": 29,
+  "meetings": 3
+ },
+ "2025-02-16": {
+  "stages": {
+   "prospecting": 7,
+   "contacted": 5,
+   "negotiating": 4,
+   "proposal_sent": 3,
+   "partner_confirmed": 2,
+   "lost": 1
+  },
+  "confirmed_value": 170000,
+  "qual": {
+   "unreviewed": 48,
+   "qualified": 24,
+   "engaged": 11,
+   "unqualified": 9
+  },
+  "interactions": 350,
+  "sends": 114,
+  "meetings": 22
+ },
+ "2025-03-02": {
+  "stages": {
+   "partner_confirmed": 10,
+   "prospecting": 9,
+   "proposal_sent": 6,
+   "contacted": 6,
+   "negotiating": 4,
+   "lost": 3
+  },
+  "confirmed_value": 915000,
+  "qual": {
+   "unreviewed": 43,
+   "qualified": 40,
+   "engaged": 16,
+   "dormant": 14,
+   "unqualified": 13
+  },
+  "interactions": 561,
+  "sends": 183,
+  "meetings": 39
+ },
+ "2025-03-15": {
+  "stages": {
+   "partner_confirmed": 17,
+   "contacted": 8,
+   "prospecting": 8,
+   "negotiating": 7,
+   "proposal_sent": 7,
+   "lost": 4
+  },
+  "confirmed_value": 1505000,
+  "qual": {
+   "qualified": 55,
+   "unreviewed": 37,
+   "dormant": 25,
+   "engaged": 23,
+   "unqualified": 16
+  },
+  "interactions": 754,
+  "sends": 243,
+  "meetings": 53
+ },
+ "2025-04-03": {
+  "stages": {
+   "partner_confirmed": 24,
+   "negotiating": 8,
+   "lost": 7,
+   "prospecting": 6,
+   "contacted": 6,
+   "proposal_sent": 6,
+   "withdrawn": 1
+  },
+  "confirmed_value": 2240000,
+  "qual": {
+   "qualified": 60,
+   "dormant": 46,
+   "engaged": 27,
+   "unreviewed": 26,
+   "unqualified": 21
+  },
+  "interactions": 925,
+  "sends": 310,
+  "meetings": 60
+ },
+ "2025-04-11": {
+  "stages": {
+   "partner_confirmed": 24,
+   "negotiating": 8,
+   "lost": 7,
+   "prospecting": 6,
+   "contacted": 6,
+   "proposal_sent": 6,
+   "withdrawn": 1
+  },
+  "confirmed_value": 2240000,
+  "qual": {
+   "qualified": 60,
+   "dormant": 53,
+   "engaged": 28,
+   "unqualified": 21,
+   "unreviewed": 18
+  },
+  "interactions": 948,
+  "sends": 321,
+  "meetings": 60
+ },
+ "2025-04-20": {
+  "stages": {
+   "partner_confirmed": 24,
+   "negotiating": 8,
+   "lost": 7,
+   "prospecting": 6,
+   "contacted": 6,
+   "proposal_sent": 6,
+   "withdrawn": 1
+  },
+  "confirmed_value": 2240000,
+  "qual": {
+   "dormant": 63,
+   "qualified": 60,
+   "engaged": 28,
+   "unqualified": 21,
+   "unreviewed": 8
+  },
+  "interactions": 950,
+  "sends": 322,
+  "meetings": 60
+ }
+}
