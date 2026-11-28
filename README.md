@@ -6,12 +6,13 @@ A command center for running a college festival's sponsorship pipeline: a dashbo
 
 | Deliverable | Where / Link |
 |---|---|
+| **Submission PDF (All-in-One)** | [Risalabs_assignment_23b0680_Anand_Shinde.pdf](./Risalabs_assignment_23b0680_Anand_Shinde.pdf) |
 | **Part 1: Three-Slide Strategy (PDF)** | [CampusFest Mumbai Sponsorship Growth Strategy.pdf](./CampusFest%20Mumbai%20Sponsorship%20Growth%20Strategy.pdf) |
 | **Part 2: Working Product (Live Web App)** | [https://shindeanand-587.github.io/campusfest-sponsorship-growth-center/](https://shindeanand-587.github.io/campusfest-sponsorship-growth-center/) |
-| **Part 3: Strategy & Product Ops README** | `README.md` (this document) |
-| **Source Presentation (PPTX)** | [CampusFest Mumbai Sponsorship Growth Strategy.pptx](./CampusFest%20Mumbai%20Sponsorship%20Growth%20Strategy.pptx) |
+| **Part 3: Strategy & Product Ops README** | `README.md` (this document) · [Google Docs Mirror](https://docs.google.com/document/d/1Z_rVYjjjxZDqywr3ZgdVAU_hv82TjR3C/edit?usp=sharing&ouid=104552461823554388127&rtpof=true&sd=true) |
+| **Source Presentation (PPTX)** | [Risalabs_assignment_23b0680_Anand_Shinde.pptx](./Risalabs_assignment_23b0680_Anand_Shinde.pptx) |
 
-> **Candidate:** Anand Shinde · IIT Bombay Campus Season 2026-27 · RISA Labs Growth APM / Product Operations Assignment
+> **Candidate:** Anand Shinde · Roll: 23b0680 · IIT Bombay Campus Season 2026-27 · RISA Labs Growth APM / Product Operations Assignment
 
 ---
 

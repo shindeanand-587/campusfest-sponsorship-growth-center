@@ -170,7 +170,7 @@ def main():
     p.Font.Name = "Arial"; p.Font.Size = 9.5; p.Font.Bold = False; p.Font.Color.RGB = COLOR_MUTED
     p = tr3.Paragraphs(4)
     p.Font.Name = "Arial"; p.Font.Size = 10.0; p.Font.Bold = True; p.Font.Color.RGB = COLOR_BLUE
-    p.ActionSettings(1).Hyperlink.Address = "https://drive.google.com/drive/folders/"
+    p.ActionSettings(1).Hyperlink.Address = "https://docs.google.com/document/d/1Z_rVYjjjxZDqywr3ZgdVAU_hv82TjR3C/edit?usp=sharing&ouid=104552461823554388127&rtpof=true&sd=true"
     p = tr3.Paragraphs(5)
     p.Font.Name = "Arial"; p.Font.Size = 10.0; p.Font.Bold = True; p.Font.Color.RGB = COLOR_BLUE
     p.ActionSettings(1).Hyperlink.Address = "https://github.com/shindeanand-587/campusfest-sponsorship-growth-center#readme"
