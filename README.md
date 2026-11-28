@@ -4,13 +4,14 @@
 
 A command center for running a college festival's sponsorship pipeline: a dashboard that measures and diagnoses, a campaign and task manager that executes, and an embedded copilot that answers from the live data and turns an insight into a task after a person confirms.
 
-| Deliverable | Where |
+| Deliverable | Where / Link |
 |---|---|
-| Part 1, three-slide strategy | Slides artifact "CampusFest Mumbai Sponsorship Growth Strategy" (export to PDF from Share › Export) |
-| Part 2, working product | Artifact "Sponsor Growth Center", or `dist/index.html` in this folder |
-| Part 3, this README | `README.md` |
+| **Part 1: Three-Slide Strategy (PDF)** | [CampusFest Mumbai Sponsorship Growth Strategy.pdf](./CampusFest%20Mumbai%20Sponsorship%20Growth%20Strategy.pdf) |
+| **Part 2: Working Product (Live Web App)** | [https://shindeanand-587.github.io/campusfest-sponsorship-growth-center/](https://shindeanand-587.github.io/campusfest-sponsorship-growth-center/) |
+| **Part 3: Strategy & Product Ops README** | `README.md` (this document) |
+| **Source Presentation (PPTX)** | [CampusFest Mumbai Sponsorship Growth Strategy.pptx](./CampusFest%20Mumbai%20Sponsorship%20Growth%20Strategy.pptx) |
 
-> **Before you submit:** put your name on slide 1 (it says `Anand Shinde`), and share the two artifacts so reviewers can open the links.
+> **Candidate:** Anand Shinde · IIT Bombay Campus Season 2026-27 · RISA Labs Growth APM / Product Operations Assignment
 
 ---
 
